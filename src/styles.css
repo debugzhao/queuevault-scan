@@ -805,6 +805,12 @@ a.pill:hover {
   letter-spacing: -0.03em;
   line-height: 1;
 }
+/* 时间下方的口径说明，例如 react 节点的「介于触发与回调之间 · ±1s」 */
+.node-time-note {
+  margin: -4px 0 12px;
+  font-size: 12px;
+  color: var(--text-dim);
+}
 .node-time.pending {
   color: var(--text-faint);
   background: none;

@@ -20,6 +20,10 @@ function Node(props: {
   state: NodeState;
   tx?: string;
   time?: number;
+  /** 覆盖默认的「+N.Ns」文案，例如区间「≤ +1.2s」 */
+  timeText?: string;
+  /** 时间下方的小字说明（精度、口径） */
+  timeNote?: string;
   live?: boolean;
   liveLabel: string;
   badge?: ReactNode;
@@ -33,9 +37,10 @@ function Node(props: {
       </div>
       <div className="node-name">{props.name}</div>
       <div className={`node-time num ${props.time === undefined ? "pending" : "gradient-text"}`}>
-        {props.time === undefined ? "—" : secs(props.time)}
+        {props.timeText ?? (props.time === undefined ? "—" : secs(props.time))}
         {props.live && <span style={{ fontSize: 14, marginLeft: 8, color: "var(--base)" }}>{props.liveLabel}</span>}
       </div>
+      {props.timeNote && <div className="node-time-note">{props.timeNote}</div>}
       <div style={{ marginBottom: 8, minHeight: 22, display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>
         <TxLink chain={props.chain} hash={props.tx} />
         {props.badge}
@@ -179,6 +184,15 @@ export function Pipeline({ scan, selected, highlight }: { scan: ScanState; selec
                     ? elapsed
                     : undefined
               }
+              // 跨链整秒时间戳分不出 react 的确切时刻，只能确定它介于触发与回调之间：有回调时显示上界区间「≤ 端到端」
+              timeText={
+                react && trace.e2eS !== undefined
+                  ? `≤ ${secs(trace.e2eS)}`
+                  : react && t0 !== undefined && trace.t1 !== undefined
+                    ? `≈ ${secs(Math.max(0, trace.t1 - t0))}`
+                    : undefined
+              }
+              timeNote={react ? t(trace.e2eS !== undefined ? "pipe.t1Range" : "pipe.t1Approx") : undefined}
               live={reactLive}
               liveLabel={t("pipe.live")}
               badge={
