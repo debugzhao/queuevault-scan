@@ -32,7 +32,7 @@ const en = {
 
   "hero.title": "Your exit, settled in seconds",
   "hero.desc":
-    "SecondLine is an ERC-4626 vault with a FIFO withdrawal queue. When a borrower repays the shared pool, Reactive grabs the liquidity back within seconds — before other lenders take it — and settles the queue in order.",
+    "SecondLine gives DeFi vaults second-level liquidity capture and automatic settlement — without building their own low-latency automation infrastructure.",
   "hero.cta": "View live pipeline",
   "stat.tvl": "Vault TVL",
   "stat.tvlFoot": "PPS {pps} · instant cash {cash}",
@@ -264,7 +264,7 @@ const zh: Record<Key, string> = {
 
   "hero.title": "排队提款，秒级到账",
   "hero.desc":
-    "秒排（秒级排队提款）是一个带 FIFO 提款队列的 ERC-4626 金库。借款人向共享池还款后，Reactive 在几秒内抢在其他存款人之前把流动性取回，并按顺序兑付排队的提款。",
+    "秒排（秒级排队提款）让 DeFi 金库无需自建低延迟自动化基础设施，即可获得秒级流动性捕获和自动兑付能力。",
   "hero.cta": "查看实时链路",
   "stat.tvl": "金库 TVL",
   "stat.tvlFoot": "PPS {pps} · 即时现金 {cash}",
