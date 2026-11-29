@@ -19,12 +19,6 @@ export function Hero({ scan }: { scan: ScanState }) {
       <div className="planet-glow" />
       <div className="planet" />
       <div className="container hero-inner">
-        <div className="eyebrow">
-          <Pill small>
-            <span className="dot" style={{ color: "var(--lasna)" }} />
-            {t("hero.eyebrow")}
-          </Pill>
-        </div>
         <h1 className="gradient-text">{t("hero.title")}</h1>
         <p>{t("hero.desc")}</p>
         <Pill btn href="#pipeline">

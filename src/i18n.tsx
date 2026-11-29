@@ -29,7 +29,6 @@ const en = {
   "sim.desc": "Local anvil + devnet-relay. Cross-chain delays are artificially injected (~0.8s per hop) and carry no experimental meaning.",
   "sim.short": "SIM",
 
-  "hero.eyebrow": "Reactive Omni Buildathon · Track 1",
   "hero.title": "Every second counts.",
   "hero.desc":
     "An ERC-4626 vault with a FIFO withdrawal queue. When a borrower repays the shared pool, Reactive grabs the liquidity back within seconds — before other lenders take it — and settles the queue in order.",
@@ -261,7 +260,6 @@ const zh: Record<Key, string> = {
   "sim.desc": "本地 anvil + devnet-relay。跨链延迟是人为注入的（每跳约 0.8 秒），没有实验意义。",
   "sim.short": "模拟",
 
-  "hero.eyebrow": "Reactive Omni Buildathon · 赛道 1",
   "hero.title": "分秒必争。",
   "hero.desc":
     "一个带 FIFO 提款队列的 ERC-4626 金库。借款人向共享池还款后，Reactive 在几秒内抢在其他存款人之前把流动性取回，并按顺序兑付排队的提款。",

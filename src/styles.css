@@ -668,9 +668,6 @@ a.pill:hover {
 .hero-inner {
   position: relative;
 }
-.eyebrow {
-  margin-bottom: 22px;
-}
 .hero h1 {
   margin: 0;
   font-size: clamp(42px, 6vw, 64px);
