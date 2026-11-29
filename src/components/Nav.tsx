@@ -60,12 +60,12 @@ export function Nav({ scan, onSearch }: { scan: ScanState; onSearch: (q: string)
   return (
     <div className={`nav-wrap ${docked ? "docked" : ""}`}>
       <nav className="nav">
-        <a className="brand" href="#top" aria-label="QueueVault Scan">
+        <a className="brand" href="#top" aria-label={t("brand")}>
           <span className="brand-mark">
             <Logo />
           </span>
           <span className="brand-text collapsible" aria-hidden={docked || undefined}>
-            QueueVault Scan
+            {t("brand")}
           </span>
         </a>
         <div className="search">

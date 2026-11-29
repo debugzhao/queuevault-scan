@@ -2,7 +2,7 @@
   "name": "queue-vault-web",
   "private": true,
   "type": "module",
-  "description": "QueueVault Scan：链上实时数据看板（Reactscan 风格）",
+  "description": "SecondLine（秒排）：链上实时数据看板",
   "scripts": {
     "dev": "vite",
     "dev:devnet": "VITE_NETWORK=devnet vite",

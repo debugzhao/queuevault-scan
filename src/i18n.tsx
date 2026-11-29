@@ -11,7 +11,8 @@ export const LANGS: { key: Lang; label: string }[] = [
 ];
 
 const en = {
-  "doc.title": "QueueVault Scan · Instant-settle withdrawal queue on Reactive",
+  "doc.title": "SecondLine · Your exit, settled in seconds",
+  "brand": "SecondLine",
 
   "nav.search": "Search by tx hash or #request id",
   "nav.notFound": "not found",
@@ -29,9 +30,9 @@ const en = {
   "sim.desc": "Local anvil + devnet-relay. Cross-chain delays are artificially injected (~0.8s per hop) and carry no experimental meaning.",
   "sim.short": "SIM",
 
-  "hero.title": "Every second counts.",
+  "hero.title": "Your exit, settled in seconds",
   "hero.desc":
-    "An ERC-4626 vault with a FIFO withdrawal queue. When a borrower repays the shared pool, Reactive grabs the liquidity back within seconds — before other lenders take it — and settles the queue in order.",
+    "SecondLine is an ERC-4626 vault with a FIFO withdrawal queue. When a borrower repays the shared pool, Reactive grabs the liquidity back within seconds — before other lenders take it — and settles the queue in order.",
   "hero.cta": "View live pipeline",
   "stat.tvl": "Vault TVL",
   "stat.tvlFoot": "PPS {pps} · instant cash {cash}",
@@ -242,7 +243,8 @@ export type Key = keyof typeof en;
 
 // Record<Key, string> 保证中文字典和英文字典的 key 完全一致，漏翻会编译失败
 const zh: Record<Key, string> = {
-  "doc.title": "QueueVault Scan · 基于 Reactive 的即时结算提款队列",
+  "doc.title": "秒排 SecondLine · 排队提款，秒级到账",
+  "brand": "秒排 SecondLine",
 
   "nav.search": "搜索交易哈希或 #请求编号",
   "nav.notFound": "未找到",
@@ -260,9 +262,9 @@ const zh: Record<Key, string> = {
   "sim.desc": "本地 anvil + devnet-relay。跨链延迟是人为注入的（每跳约 0.8 秒），没有实验意义。",
   "sim.short": "模拟",
 
-  "hero.title": "分秒必争。",
+  "hero.title": "排队提款，秒级到账",
   "hero.desc":
-    "一个带 FIFO 提款队列的 ERC-4626 金库。借款人向共享池还款后，Reactive 在几秒内抢在其他存款人之前把流动性取回，并按顺序兑付排队的提款。",
+    "秒排（秒级排队提款）是一个带 FIFO 提款队列的 ERC-4626 金库。借款人向共享池还款后，Reactive 在几秒内抢在其他存款人之前把流动性取回，并按顺序兑付排队的提款。",
   "hero.cta": "查看实时链路",
   "stat.tvl": "金库 TVL",
   "stat.tvlFoot": "PPS {pps} · 即时现金 {cash}",
