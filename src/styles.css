@@ -878,25 +878,30 @@ a.pill:hover {
   position: relative;
   margin-top: 22px;
 }
+/* 柱宽自适应：60 根柱子在半宽卡片里放不下固定的 6px + 5px 间距（约 659px），
+   所以柱宽以 6px 为基准、最窄可缩到 2px，间距按容器宽度取 2–5px；右侧留 28px 给刻度标签。
+   overflow: hidden 是兜底，tooltip 在 .bars 之外，不会被裁掉 */
 .bars {
   display: flex;
   align-items: flex-end;
-  gap: 5px;
+  gap: clamp(2px, 0.8%, 5px);
   height: 200px;
+  margin-right: 28px;
   padding: 0 2px;
+  overflow: hidden;
   border-bottom: 1px solid rgba(173, 206, 255, 0.1);
 }
 .bar-col {
   position: relative;
   display: flex;
   flex-direction: column-reverse;
-  width: 6px;
-  flex: none;
+  flex: 0 1 6px;
+  min-width: 2px;
   cursor: pointer;
 }
 .bar-col i {
   display: block;
-  width: 6px;
+  width: 100%;
 }
 .bar-col i.seg-l {
   background: var(--lasna);
