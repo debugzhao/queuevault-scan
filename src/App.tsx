@@ -12,7 +12,7 @@ import { DEPLOYMENTS, NETWORK } from "./config";
 import { useI18n } from "./i18n";
 import { useScan } from "./useScan";
 
-const REPO = (import.meta.env.VITE_REPO_URL as string | undefined) ?? "https://github.com/debugzhao/reactive-hackathon";
+const REPO = (import.meta.env.VITE_REPO_URL as string | undefined) ?? "https://github.com/debugzhao/secondline";
 const DOC = `${REPO}/blob/master/docs/${encodeURIComponent("即时结算提款队列-产品与技术方案.md")}`;
 
 export function App() {

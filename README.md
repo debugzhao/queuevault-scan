@@ -1,7 +1,7 @@
 # ⚡ QueueVault Scan
 
 Read-only live dashboard for **queue-vault**, an instant-settle withdrawal queue built on Reactive Network (Reactive Omni Buildathon · Track 1 "Every Second Counts").
-只读实时看板，配合合约仓库 [reactive-hackathon](https://github.com/debugzhao/reactive-hackathon) 使用。
+只读实时看板，配合合约仓库 [secondline](https://github.com/debugzhao/secondline) 使用。
 
 - 不接钱包、不发交易，所有数字都通过 RPC 实时读取自链上
 - 唯一的静态数据是构建时打包进来的实验 CSV
@@ -20,8 +20,8 @@ Read-only live dashboard for **queue-vault**, an instant-settle withdrawal queue
 所以请在合约仓库里使用：
 
 ```bash
-git clone --recursive https://github.com/debugzhao/reactive-hackathon.git
-cd reactive-hackathon/queue-vault/web && npm install
+git clone --recursive https://github.com/debugzhao/secondline.git
+cd secondline/queue-vault/web && npm install
 ```
 
 已经 clone 过合约仓库的话：
